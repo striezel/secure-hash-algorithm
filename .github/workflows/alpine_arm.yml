@@ -6,7 +6,7 @@ jobs:
   alpine:
     runs-on: ubuntu-24.04-arm
     container:
-      image: 'alpine:3.24'
+      image: 'alpine:3.25'
       # Volume needed for monkey-patch step.
       volumes:
         - /tmp:/__e/node24
@@ -26,7 +26,7 @@ jobs:
         run: |
           apk add nodejs
           sed -i 's~ID=alpine~ID=nopine~g' /etc/os-release
-          # Alpine 3.24 has Node.js 24, too, so this works.
+          # Alpine 3.25 has Node.js 26, so this may or may not work.
           mkdir -p /__e/node24/bin
           ln -sf /usr/bin/node /__e/node24/bin/node
       # Checks-out the repository under $GITHUB_WORKSPACE.
