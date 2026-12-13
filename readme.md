@@ -14,8 +14,8 @@ SHA-384 (384bit) and SHA-512 (512bit) checksums, if desired.
 
 ## Program call
 
-Since this (obviously) is a command line program, you can call it
-via command line/ shell. A list of valid options follows below.
+Since this is a command line program, you can call it via command line/ shell.
+A list of valid options follows below.
 
 ### Synopsis
 
